@@ -27,6 +27,17 @@ The model was trained on `crowdsourced` audio only, yet improved on all six sour
 
 Per utterance: **1,327 improved**, 125 unchanged, 48 got worse.
 
+### Train, dev and test
+
+| Split | Utterances | WER before | WER after | CER before | CER after |
+|---|---|---|---|---|---|
+| Train (random sample) | 475 | 0.847 | 0.186 | 0.338 | 0.038 |
+| Dev | 475 | 0.836 | 0.309 | 0.360 | 0.073 |
+| Test, `crowdsourced` only | 250 | 0.823 | 0.349 | 0.283 | 0.082 |
+| Test, all sources | 1,500 | 1.094 | 0.561 | 0.735 | 0.204 |
+
+Train and dev come from `crowdsourced`, so the fair comparison is with the `crowdsourced` test row. The baseline is similar on all three, but after fine-tuning the train WER is much lower than the dev WER (0.186 vs 0.309): the model **overfits** the 20 hours of training audio. More data or stronger regularization would be the next things to try. Dev and `crowdsourced` test are close, so dev was a reasonable guide for in-domain performance, but not for the other five sources.
+
 ## Error analysis
 
 ### Repetition loops
@@ -124,11 +135,11 @@ pip install torch transformers==5.27.1 peft==0.22.0 jiwer soundfile pandas numpy
 1. **Data:** run `data.ipynb` to download the first archive part, extract it and write `data/train.csv`, `data/dev.csv` and `data/test.csv`.
 2. **Smoke test:** `python train.py --smoke`
 3. **Train and evaluate:** `python train.py`. The script selects `mps` or `cpu`; for an NVIDIA GPU set `device = "cuda"` (as was done for the reported run).
-4. **Compare:** run `compare.ipynb`.
+4. **Compare:** run `compare.ipynb`. Its last cell computes the train and dev metrics (`results/train_dev_metrics.csv`).
 
 `eval.py [adapter_dir]` evaluates a saved adapter (default `outputs/lora/best`). It resumes from `results/lora_predictions.csv`, so move that file away to start a new evaluation. Adapter weights are not included in this repository.
 
-The baseline was measured on a T4 GPU and the fine-tuned model on an Apple M4, on the same test utterances.
+On the test set, the baseline was measured on a T4 GPU and the fine-tuned model on an Apple M4, on the same utterances.
 
 ## Limitations and next steps
 
@@ -142,4 +153,4 @@ The baseline was measured on a T4 GPU and the fine-tuned model on an Apple M4, o
 
 Mussakhojayeva, Khassanov, Varol. *KSC2: An Industrial-Scale Open-Source Kazakh Speech Corpus.* Interspeech 2022. [doi:10.21437/Interspeech.2022-421](https://doi.org/10.21437/Interspeech.2022-421)
 
-The ISSAI page lists the corpus under CC BY 4.0, while its Hugging Face card says MIT. The corpus itself is not included in this repository. Transcripts of the test utterances appear in the prediction files, and `compare.ipynb` embeds a few test clips as error examples.
+The ISSAI page lists the corpus under CC BY 4.0, while its Hugging Face card says MIT. The corpus itself is not included in this repository. Transcripts of the test utterances appear in the prediction files and in `compare.ipynb`; its audio players are filled in only when you run it locally.
