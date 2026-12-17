@@ -1,0 +1,200 @@
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights: 100%|██████████| 479/479 [00:00<00:00, 16564.33it/s]
+=== BASELINE ===
+[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] The attention mask is not set with a batched input, and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+eval 0 / 1500
+eval 160 / 1500
+eval 320 / 1500
+eval 480 / 1500
+eval 640 / 1500
+eval 800 / 1500
+eval 960 / 1500
+eval 1120 / 1500
+eval 1280 / 1500
+eval 1440 / 1500
+ALL            WER=1.094 CER=0.735
+crowdsourced   WER=0.823 CER=0.283
+parliament     WER=1.181 CER=0.946
+podcasts       WER=1.186 CER=0.828
+radio          WER=1.213 CER=1.076
+talkshow       WER=1.095 CER=0.762
+tv_news        WER=1.019 CER=0.443
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+trainable params: 1,769,472 || all params: 243,504,384 || trainable%: 0.7267
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1125.91it/s]
+epoch 1 step 20/3555 loss 1.132 left ~181 min
+epoch 1 step 40/3555 loss 1.008 left ~181 min
+epoch 1 step 60/3555 loss 0.758 left ~180 min
+epoch 1 step 80/3555 loss 0.467 left ~179 min
+epoch 1 step 100/3555 loss 0.756 left ~178 min
+epoch 1 step 120/3555 loss 0.593 left ~177 min
+epoch 1 step 140/3555 loss 0.598 left ~176 min
+epoch 1 step 160/3555 loss 0.604 left ~175 min
+epoch 1 step 180/3555 loss 0.589 left ~174 min
+epoch 1 step 200/3555 loss 0.508 left ~173 min
+epoch 1 step 220/3555 loss 0.430 left ~172 min
+epoch 1 step 240/3555 loss 0.403 left ~171 min
+epoch 1 step 260/3555 loss 0.492 left ~170 min
+epoch 1 step 280/3555 loss 0.606 left ~169 min
+epoch 1 step 300/3555 loss 0.480 left ~168 min
+epoch 1 step 320/3555 loss 0.600 left ~167 min
+epoch 1 step 340/3555 loss 0.566 left ~166 min
+epoch 1 step 360/3555 loss 0.436 left ~165 min
+epoch 1 step 380/3555 loss 0.343 left ~164 min
+epoch 1 step 400/3555 loss 0.415 left ~163 min
+epoch 1 step 420/3555 loss 0.358 left ~162 min
+epoch 1 step 440/3555 loss 0.310 left ~161 min
+epoch 1 step 460/3555 loss 0.350 left ~160 min
+epoch 1 step 480/3555 loss 0.402 left ~159 min
+epoch 1 step 500/3555 loss 0.438 left ~158 min
+epoch 1 step 520/3555 loss 0.489 left ~157 min
+epoch 1 step 540/3555 loss 0.421 left ~156 min
+epoch 1 step 560/3555 loss 0.562 left ~155 min
+epoch 1 step 580/3555 loss 0.319 left ~154 min
+epoch 1 step 600/3555 loss 0.302 left ~153 min
+epoch 1 step 620/3555 loss 0.457 left ~152 min
+epoch 1 step 640/3555 loss 0.304 left ~151 min
+epoch 1 step 660/3555 loss 0.424 left ~150 min
+epoch 1 step 680/3555 loss 0.426 left ~148 min
+epoch 1 step 700/3555 loss 0.402 left ~147 min
+epoch 1 step 720/3555 loss 0.469 left ~146 min
+epoch 1 step 740/3555 loss 0.444 left ~145 min
+epoch 1 step 760/3555 loss 0.342 left ~144 min
+epoch 1 step 780/3555 loss 0.436 left ~143 min
+epoch 1 step 800/3555 loss 0.445 left ~142 min
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+epoch 1 step 820/3555 loss 0.268 left ~141 min
+epoch 1 step 840/3555 loss 0.408 left ~140 min
+epoch 1 step 860/3555 loss 0.327 left ~139 min
+epoch 1 step 880/3555 loss 0.337 left ~138 min
+epoch 1 step 900/3555 loss 0.539 left ~137 min
+epoch 1 step 920/3555 loss 0.419 left ~136 min
+epoch 1 step 940/3555 loss 0.378 left ~135 min
+epoch 1 step 960/3555 loss 0.199 left ~134 min
+epoch 1 step 980/3555 loss 0.257 left ~133 min
+epoch 1 step 1000/3555 loss 0.249 left ~132 min
+epoch 1 step 1020/3555 loss 0.439 left ~131 min
+epoch 1 step 1040/3555 loss 0.502 left ~130 min
+epoch 1 step 1060/3555 loss 0.394 left ~129 min
+epoch 1 step 1080/3555 loss 0.319 left ~128 min
+epoch 1 step 1100/3555 loss 0.473 left ~127 min
+epoch 1 step 1120/3555 loss 0.245 left ~126 min
+epoch 1 step 1140/3555 loss 0.175 left ~125 min
+epoch 1 step 1160/3555 loss 0.340 left ~124 min
+epoch 1 step 1180/3555 loss 0.319 left ~123 min
+epoch 1 dev_loss 0.3341
+epoch 2 step 1200/3555 loss 0.178 left ~124 min
+epoch 2 step 1220/3555 loss 0.197 left ~123 min
+epoch 2 step 1240/3555 loss 0.221 left ~122 min
+epoch 2 step 1260/3555 loss 0.274 left ~121 min
+epoch 2 step 1280/3555 loss 0.178 left ~120 min
+epoch 2 step 1300/3555 loss 0.157 left ~119 min
+epoch 2 step 1320/3555 loss 0.259 left ~118 min
+epoch 2 step 1340/3555 loss 0.266 left ~117 min
+epoch 2 step 1360/3555 loss 0.168 left ~116 min
+epoch 2 step 1380/3555 loss 0.296 left ~115 min
+epoch 2 step 1400/3555 loss 0.160 left ~113 min
+epoch 2 step 1420/3555 loss 0.239 left ~112 min
+epoch 2 step 1440/3555 loss 0.414 left ~111 min
+epoch 2 step 1460/3555 loss 0.177 left ~110 min
+epoch 2 step 1480/3555 loss 0.228 left ~109 min
+epoch 2 step 1500/3555 loss 0.242 left ~108 min
+epoch 2 step 1520/3555 loss 0.257 left ~107 min
+epoch 2 step 1540/3555 loss 0.211 left ~106 min
+epoch 2 step 1560/3555 loss 0.223 left ~105 min
+epoch 2 step 1580/3555 loss 0.274 left ~104 min
+epoch 2 step 1600/3555 loss 0.260 left ~103 min
+epoch 2 step 1620/3555 loss 0.250 left ~102 min
+epoch 2 step 1640/3555 loss 0.226 left ~101 min
+epoch 2 step 1660/3555 loss 0.237 left ~99 min
+epoch 2 step 1680/3555 loss 0.118 left ~98 min
+epoch 2 step 1700/3555 loss 0.257 left ~97 min
+epoch 2 step 1720/3555 loss 0.288 left ~96 min
+epoch 2 step 1740/3555 loss 0.344 left ~95 min
+epoch 2 step 1760/3555 loss 0.297 left ~94 min
+epoch 2 step 1780/3555 loss 0.246 left ~93 min
+epoch 2 step 1800/3555 loss 0.181 left ~92 min
+epoch 2 step 1820/3555 loss 0.334 left ~91 min
+epoch 2 step 1840/3555 loss 0.190 left ~90 min
+epoch 2 step 1860/3555 loss 0.214 left ~89 min
+epoch 2 step 1880/3555 loss 0.238 left ~88 min
+epoch 2 step 1900/3555 loss 0.217 left ~87 min
+epoch 2 step 1920/3555 loss 0.198 left ~86 min
+epoch 2 step 1940/3555 loss 0.182 left ~85 min
+epoch 2 step 1960/3555 loss 0.488 left ~84 min
+epoch 2 step 1980/3555 loss 0.302 left ~82 min
+epoch 2 step 2000/3555 loss 0.229 left ~81 min
+epoch 2 step 2020/3555 loss 0.076 left ~80 min
+epoch 2 step 2040/3555 loss 0.172 left ~79 min
+epoch 2 step 2060/3555 loss 0.284 left ~78 min
+epoch 2 step 2080/3555 loss 0.178 left ~77 min
+epoch 2 step 2100/3555 loss 0.220 left ~76 min
+epoch 2 step 2120/3555 loss 0.146 left ~75 min
+epoch 2 step 2140/3555 loss 0.205 left ~74 min
+epoch 2 step 2160/3555 loss 0.157 left ~73 min
+epoch 2 step 2180/3555 loss 0.144 left ~72 min
+epoch 2 step 2200/3555 loss 0.209 left ~71 min
+epoch 2 step 2220/3555 loss 0.357 left ~70 min
+epoch 2 step 2240/3555 loss 0.216 left ~69 min
+epoch 2 step 2260/3555 loss 0.368 left ~68 min
+epoch 2 step 2280/3555 loss 0.282 left ~67 min
+epoch 2 step 2300/3555 loss 0.212 left ~66 min
+epoch 2 step 2320/3555 loss 0.117 left ~65 min
+epoch 2 step 2340/3555 loss 0.176 left ~63 min
+epoch 2 step 2360/3555 loss 0.206 left ~62 min
+epoch 2 dev_loss 0.2753
+epoch 3 step 2380/3555 loss 0.196 left ~62 min
+epoch 3 step 2400/3555 loss 0.182 left ~61 min
+epoch 3 step 2420/3555 loss 0.118 left ~60 min
+epoch 3 step 2440/3555 loss 0.171 left ~59 min
+epoch 3 step 2460/3555 loss 0.074 left ~58 min
+epoch 3 step 2480/3555 loss 0.077 left ~57 min
+epoch 3 step 2500/3555 loss 0.184 left ~56 min
+epoch 3 step 2520/3555 loss 0.189 left ~55 min
+epoch 3 step 2540/3555 loss 0.177 left ~54 min
+epoch 3 step 2560/3555 loss 0.157 left ~52 min
+epoch 3 step 2580/3555 loss 0.171 left ~51 min
+epoch 3 step 2600/3555 loss 0.174 left ~50 min
+epoch 3 step 2620/3555 loss 0.147 left ~49 min
+epoch 3 step 2640/3555 loss 0.135 left ~48 min
+epoch 3 step 2660/3555 loss 0.122 left ~47 min
+epoch 3 step 2680/3555 loss 0.167 left ~46 min
+epoch 3 step 2700/3555 loss 0.127 left ~45 min
+epoch 3 step 2720/3555 loss 0.169 left ~44 min
+epoch 3 step 2740/3555 loss 0.074 left ~43 min
+epoch 3 step 2760/3555 loss 0.200 left ~42 min
+epoch 3 step 2780/3555 loss 0.116 left ~41 min
+epoch 3 step 2800/3555 loss 0.183 left ~40 min
+epoch 3 step 2820/3555 loss 0.153 left ~39 min
+epoch 3 step 2840/3555 loss 0.188 left ~38 min
+epoch 3 step 2860/3555 loss 0.169 left ~37 min
+epoch 3 step 2880/3555 loss 0.189 left ~36 min
+epoch 3 step 2900/3555 loss 0.204 left ~34 min
+epoch 3 step 2920/3555 loss 0.206 left ~33 min
+epoch 3 step 2940/3555 loss 0.135 left ~32 min
+epoch 3 step 2960/3555 loss 0.222 left ~31 min
+epoch 3 step 2980/3555 loss 0.059 left ~30 min
+epoch 3 step 3000/3555 loss 0.106 left ~29 min
+epoch 3 step 3020/3555 loss 0.161 left ~28 min
+epoch 3 step 3040/3555 loss 0.152 left ~27 min
+epoch 3 step 3060/3555 loss 0.147 left ~26 min
+epoch 3 step 3080/3555 loss 0.124 left ~25 min
+epoch 3 step 3100/3555 loss 0.110 left ~24 min
+epoch 3 step 3120/3555 loss 0.095 left ~23 min
+epoch 3 step 3140/3555 loss 0.105 left ~22 min
+epoch 3 step 3160/3555 loss 0.102 left ~21 min
+epoch 3 step 3180/3555 loss 0.065 left ~20 min
+epoch 3 step 3200/3555 loss 0.187 left ~19 min
+epoch 3 step 3220/3555 loss 0.188 left ~18 min
+epoch 3 step 3240/3555 loss 0.147 left ~17 min
+epoch 3 step 3260/3555 loss 0.104 left ~15 min
+epoch 3 step 3280/3555 loss 0.146 left ~14 min
+epoch 3 step 3300/3555 loss 0.089 left ~13 min
+epoch 3 step 3320/3555 loss 0.101 left ~12 min
+epoch 3 step 3340/3555 loss 0.067 left ~11 min
+epoch 3 step 3360/3555 loss 0.176 left ~10 min
+epoch 3 step 3380/3555 loss 0.137 left ~9 min
+epoch 3 step 3400/3555 loss 0.183 left ~8 min
